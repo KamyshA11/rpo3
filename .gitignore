@@ -1,0 +1,673 @@
+# =====================
+# Node.js / JavaScript / Frontend (КРИТИЧЕСКИ ВАЖНО!)
+# =====================
+
+# Node modules (ЭТО САМОЕ ВАЖНОЕ!)
+node_modules/
+node_modules_*/
+/frontend/node_modules/
+/frontend/node_modules_*/
+**/node_modules/
+**/node_modules_*/
+
+# Node.js extraction folders
+node-extract/
+node18/
+node*/
+node-v*/
+node-v*.*/
+node-v*.*-win-x64/
+
+# npm / yarn / pnpm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build outputs
+/frontend/build/
+/frontend/dist/
+/frontend/.next/
+/frontend/out/
+/frontend/.nuxt/
+/frontend/.output/
+
+# Frontend temporary files
+/frontend/.cache/
+/frontend/.parcel-cache/
+/frontend/.vite/
+/frontend/.svelte-kit/
+
+# =====================
+# Go build artifacts
+# =====================
+
+# Binaries (добавляем все возможные варианты)
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.bin
+server
+server.exe
+transport-api
+transport-api.exe
+api
+api.exe
+main
+main.exe
+cmd/server/server
+cmd/server/server.exe
+
+# Go build directories
+/bin/
+/dist/
+/build/
+/tmp/
+
+# Go workspace files
+go.work
+go.work.sum
+go.work.local
+
+# =====================
+# Archive files (НИКОГДА не коммитить!)
+# =====================
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.gz
+*.bz2
+*.xz
+go.zip
+transport-api.zip
+
+# =====================
+# Windows specific
+# =====================
+nul
+NUL
+*.exe
+*.dll
+*.so
+*.dylib
+*.lib
+*.obj
+*.pdb
+*.idb
+*.ilk
+*.map
+*.exp
+
+# Windows temp files
+*.tmp
+*.temp
+*.cache
+*.log
+
+# =====================
+# Продолжение вашего существующего .gitignore
+# (оставляем все ваши текущие правила)
+# =====================
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+/logs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Docker
+.docker/
+docker-compose.override.yml
+
+# SSL certificates
+ssl/*.pem
+ssl/*.key
+ssl/*.crt
+*.pem
+*.key
+*.crt
+
+# Environment
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+
+# Coverage reports
+*.cover
+*.out
+htmlcov/
+.coverage
+
+# =====================
+# Cleanup already tracked files (инструкция ниже)
+# =====================
+
+# =====================
+# Go (Backend)
+# =====================
+
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.dll.a
+*.so.dbg
+*.test
+*.out
+
+# Go build artifacts
+/bin/
+/dist/
+/server
+/server.exe
+/transport-api
+/transport-api.exe
+/transport-api-server
+/transport-api-server.exe
+
+# Go workspace files
+go.work
+go.work.sum
+go.work.local
+
+# Dependency directories
+vendor/
+/vendor
+
+# Test binaries
+*.test
+
+# Coverage files
+*.cover
+*.out
+*.profile
+*.cov
+coverage.html
+
+# =====================
+# Flutter / Frontend
+# =====================
+
+# Flutter build artifacts
+/frontend/.dart_tool/
+/frontend/.packages
+/frontend/build/
+/frontend/ios/.symlinks/
+/frontend/ios/Flutter/Generated.xcconfig
+/frontend/ios/Flutter/flutter_export_environment.sh
+/frontend/ios/Flutter/flutter_assets/
+/frontend/ios/ServiceDefinitions.json
+/frontend/ios/Runner/GeneratedPluginRegistrant.*
+
+# Android related
+/frontend/android/app/src/main/java/io/flutter/plugins/
+/frontend/android/local.properties
+/frontend/android/.gradle/
+/frontend/android/.idea/
+/frontend/android/app/.classpath
+/frontend/android/app/.project
+/frontend/android/app/.settings/
+/frontend/android/build/
+/frontend/android/app/build/
+/frontend/android/captures/
+
+# iOS/Xcode related
+/frontend/ios/Pods/
+/frontend/ios/Podfile.lock
+/frontend/ios/.symlinks/
+/frontend/ios/Flutter/App.framework
+/frontend/ios/Flutter/Flutter.framework
+/frontend/ios/Flutter/Flutter.podspec
+/frontend/ios/Flutter/Generated.xcconfig
+/frontend/ios/Flutter/app.flx
+/frontend/ios/Flutter/app.zip
+/frontend/ios/Flutter/flutter_assets/
+/frontend/ios/Flutter/flutter_export_environment.sh
+/frontend/ios/ServiceDefinitions.json
+/frontend/ios/Runner/GeneratedPluginRegistrant.*
+/frontend/ios/Runner/Info.plist
+*.xcworkspace
+
+# Flutter specific
+/frontend/.flutter-plugins
+/frontend/.flutter-plugins-dependencies
+/frontend/.metadata
+/frontend/lib/generated_plugin_registrant.dart
+/frontend/pubspec.lock
+/frontend/pubspec_overrides.yaml
+
+# Flutter web
+/frontend/build/web/
+/frontend/web/
+
+# Flutter macOS
+/frontend/macos/Flutter/GeneratedPluginRegistrant.swift
+/frontend/macos/Flutter/ephemeral/
+/frontend/Flutter/ephemeral/
+
+# =====================
+# Database files
+# =====================
+
+# SQLite databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.sqlitedb
+*.db3
+*.s3db
+
+# Data directory
+/data/
+/db/
+*.db-journal
+transport.db
+transport.db.backup
+
+# =====================
+# Logs and temporary files
+# =====================
+
+# Logs
+*.log
+/logs/
+/nginx/logs/
+/var/log/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.#*
+\#*#
+._*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.Trash
+desktop.ini
+$RECYCLE.BIN/
+
+# =====================
+# IDE and Editor files
+# =====================
+
+# Visual Studio Code
+.vscode/
+.vscode/settings.json
+.vscode/tasks.json
+.vscode/launch.json
+.vscode/extensions.json
+*.code-workspace
+
+# IntelliJ IDEA / GoLand / Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.idea_modules/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/gradle.xml
+.idea/libraries/
+.idea/caches/
+.idea/modules.xml
+.idea/shelf/
+.idea/httpRequests/
+
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# Vim
+*.swp
+*.swo
+*~
+.vim/
+.vimrc
+.gvimrc
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+.sublime/
+.sublime/
+
+# =====================
+# Docker and Nginx
+# =====================
+
+# Docker
+.docker/
+docker-compose.override.yml
+docker-compose.override.yaml
+*.dockerignore
+Dockerfile.dev
+
+# Nginx
+/nginx/conf/nginx.conf.bak
+/nginx/sites-enabled/
+/nginx/sites-available/
+/nginx/ssl/*.key
+/nginx/ssl/*.pem
+/nginx/ssl/*.crt
+/nginx/ssl/*.csr
+/nginx/client_body_temp/
+/nginx/proxy_temp/
+/nginx/fastcgi_temp/
+/nginx/uwsgi_temp/
+/nginx/scgi_temp/
+
+# SSL certificates (keep only if not sharing)
+ssl/*.key
+ssl/*.pem
+ssl/*.crt
+ssl/*.csr
+*.key
+*.pem
+*.crt
+*.csr
+*.der
+*.cer
+
+# =====================
+# Environment and Config
+# =====================
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+*.env
+.envrc
+
+# Configuration files with secrets
+config/secrets.yaml
+config/secrets.yml
+config/development.yml
+config/production.yml
+credentials.json
+service-account.json
+*.secret
+secrets/
+
+# =====================
+# Dependencies and build artifacts
+# =====================
+
+# Node / npm (if needed)
+node_modules/
+node-extract/
+node18/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+.npm/
+.yarn/
+
+# Python (if needed)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Archive files
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+go.zip
+
+# =====================
+# Deployment and System
+# =====================
+
+# Systemd service files (if deploying)
+*.service
+*.socket
+*.timer
+
+# Kubernetes
+*.kubeconfig
+kubeconfig
+.secret/
+*.secret.yaml
+
+# CI/CD
+.circleci/
+.jenkins/
+.github/workflows/*.local.yaml
+.gitlab-ci-local.yml
+
+# =====================
+# Documentation and misc
+# =====================
+
+# Output of documentation generators
+/docs/_build/
+/docs/.doctrees/
+/docs/_autosummary/
+
+# Coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Profiling data
+*.cpu.pprof
+*.mem.pprof
+*.block.pprof
+*.mutex.pprof
+
+# =====================
+# Windows specific
+# =====================
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+ehthumbs_vista.db
+
+# Dump file
+*.stackdump
+
+# Folder config file
+[Dd]esktop.ini
+
+# Recycle Bin used on file shares
+$RECYCLE.BIN/
+
+# Windows Installer files
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+
+# Windows shortcuts
+*.lnk
+
+# =====================
+# Linux specific
+# =====================
+
+# Linux temporary files
+.*.swp
+.*.swo
+*~
+
+# =====================
+# macOS specific
+# =====================
+
+# General
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Icon must end with two \r
+Icon
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# =====================
+# Project specific
+# =====================
+
+# Your application specific files
+*.pid
+*.socket
+tmp/
+temp/
+data/
+storage/
+uploads/
+
+# Backup files
+*.backup
+*.bak
+*.old
+*.orig
+*.rej
+
+# Debug files
+*.dSYM/
+*.dSYM.zip
+*.gcno
+*.gcda
+*.gcov
+
+# Mock files
+*_mock.go
+*_test.go.mock
+
+# Certificates and keys (if generated)
+*.pfx
+*.p12
+*.jks
+
+# Performance testing
+*.test.log
+*.bench
+*.bench.log
+
+# Load testing
+*.jmx
+*.jtl
+
+# =====================
+# Hidden files (general)
+# =====================
+.*
+!.gitignore
+!.gitattributes
+!.dockerignore
+!.env.example
+!*.sample
+
+# Keep these important config files if they exist
+!.github/
+!.vscode/settings.example.json
+!.idea/runConfigurations/
